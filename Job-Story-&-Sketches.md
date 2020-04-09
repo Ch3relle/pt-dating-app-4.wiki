@@ -1,8 +1,10 @@
 ## Job Story
 
+> "When I have a night off than I want to be able to set up a profile, so I can start searching for matches."
+
 > "Wanneer ik een vrije avond heb dan wil ik een profiel aan kunnen maken zodat ik kan beginnen met het zoeken van een match."
 
-### Schetsen
+### Sketches
 ![20200320_110201_2](https://user-images.githubusercontent.com/60677803/77154499-1d76f880-6a9c-11ea-8189-ddd9ed2b99c2.jpg)
 
 ![20200320_110053_2](https://user-images.githubusercontent.com/60677803/77154039-392dcf00-6a9b-11ea-947c-766397ad65dc.jpg)
