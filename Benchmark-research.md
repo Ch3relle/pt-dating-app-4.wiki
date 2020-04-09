@@ -1,21 +1,25 @@
-## Benchmark onderzoek
+## Benchmark research
+
+### In general
+Below you'll find general user intentions, search and actions.
 
 #### User intentions
-* Nieuwe mensen ontmoeten nadat ze zijn verhuisd
+* Meeting new people after having moved recently
 * One night stands
-* Een (serieuze) relatie
-* Vriendschap
-* Daten
-* Gezelschap
+* A serious relationship
+* Friendship
+* Dating
+* Entertainment
+* Company
 
 #### User search
-* Iemand die zoekt op uiterlijk
-* Iemand die zoekt op gelijke interesses
-* Een man die zoekt naar vrouwen
-* Een man die zoekt naar mannen
-* Een vrouw die zoekt naar mannen
-* Een vrouw die zoekt naar vrouwen
-* Een man/vrouw zoekt naar beiden
+* Someone who searches based on looks
+* Someone who searches based on similar interests
+* A man who looks for women
+* A man who looks for men
+* A woman who looks for men
+* A woman who looks for women
+* A man/woman who looks for both
 
 #### User actions
 * Registreren
@@ -28,3 +32,6 @@
 * Foto's sturen
 * Foto's ontvangen
 * Chatten
+
+### Small deep dive into: Tinder
+
