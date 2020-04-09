@@ -1,0 +1,1 @@
+On this page, I will discuss my reasoning behind the different programs and plugins I will use to make the registration feature.
