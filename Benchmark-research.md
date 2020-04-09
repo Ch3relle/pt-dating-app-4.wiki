@@ -34,4 +34,6 @@ Below you'll find general user intentions, search and actions.
 * Chatting
 
 ### Small deep dive into: Tinder
+Tinder is a well known dating app, which has been around since September 12th 2012. What made the application so well known among the public was a feature: swiping. The whole idea: as a user of the app, you are supposed to show your interest by swiping away people you have no interest for and people you do have interest for.
 
+For this project, I have decided to download the app and get a bit of an idea of the UI and design of a dating app, in this case, Tinder.
