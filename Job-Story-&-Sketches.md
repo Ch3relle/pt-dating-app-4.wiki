@@ -2,8 +2,10 @@
 
 The feature I want to create for this project: register. I have made created the following job story:
 
+Dutch
 > "When I have a night off than I want to be able to set up a profile, so I can start searching for matches."
 
+English
 > "Wanneer ik een vrije avond heb dan wil ik een profiel aan kunnen maken zodat ik kan beginnen met het zoeken van een match."
 
 ### Sketches
