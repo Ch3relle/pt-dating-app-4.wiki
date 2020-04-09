@@ -22,16 +22,16 @@ Below you'll find general user intentions, search and actions.
 * A man/woman who looks for both
 
 #### User actions
-* Registreren
-* Profiel bijwerken
-* Zoeken
-* Upgrade account
-* Berichtjes sturen
-* Berichtjes lezen
-* Liken
-* Foto's sturen
-* Foto's ontvangen
-* Chatten
+* Register
+* Editing user profile
+* Search
+* Upgrading account
+* Sending messages
+* Reading messages
+* Liking
+* Posting photos
+* Receiving photos
+* Chatting
 
 ### Small deep dive into: Tinder
 
