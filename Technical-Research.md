@@ -4,7 +4,7 @@ On this page, I will discuss my reasoning behind the different programs and plug
 * Plugins (code editor)
 * Templating engine
 * Package manager
-* [Packages](#anchors-in-markdown)
+* [Packages](#packages)
 
 ### Code editor: Atom
 * _Waarom?_: Ik heb van meerdere mensen om mij heen gehoord dat zij gebruik maken van Atom en dat het een goede volgende stap was van Brackets wat ik voorheen gebruikte.
@@ -59,22 +59,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Interdum et malesuada f
 
 
 
+### Packages
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-[Packages](#anchors-in-markdown)
