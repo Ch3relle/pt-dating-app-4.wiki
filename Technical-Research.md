@@ -9,12 +9,6 @@ On this page, I will discuss my reasoning behind the different programs and plug
 ### Code editor: Atom
 * _Waarom?_: Ik heb van meerdere mensen om mij heen gehoord dat zij gebruik maken van Atom en dat het een goede volgende stap was van Brackets wat ik voorheen gebruikte.
 
-Plugins:
-* atom-beautify
-* atom-html-preview
-* emmet
-* language-ejs
-* platformio-ide-terminal
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut tempor, justo vel accumsan aliquet, odio dolor iaculis augue, vitae euismod erat massa non felis. In tellus ipsum, bibendum nec pellentesque ullamcorper, mollis in nunc. Nunc blandit enim nunc, id egestas nisi ultrices non. Vivamus a lectus libero. Orci varius natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus purus turpis, fringilla in lacus a, egestas egestas libero. Aenean consequat velit vel sapien sollicitudin, id varius lorem volutpat. Vivamus luctus commodo nibh, at porta tellus fermentum ac. Nullam a nisi interdum neque lobortis sollicitudin a id urna. Phasellus elementum iaculis felis, tristique pulvinar felis posuere sit amet. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur condimentum nulla nisi, quis scelerisque velit porttitor nec. Phasellus imperdiet metus a diam mollis, eget congue lectus sollicitudin. Donec vitae sem eget nibh condimentum blandit.
 
@@ -58,6 +52,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Interdum et malesuada f
 ### Code editor
 
 ### Plugins
+* atom-beautify
+* atom-html-preview
+* emmet
+* language-ejs
+* platformio-ide-terminal
 
 ### Templating engine
 
