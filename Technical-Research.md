@@ -3,7 +3,7 @@ On this page, I will discuss my reasoning behind the different programs and plug
 * Code editor
 * Plugins (code editor)
 * Templating engine
-* Package manager
+* [Package manager] (#package-manager)
 * [Packages](#packages)
 
 ### Code editor: Atom
@@ -57,7 +57,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Interdum et malesuada f
 
 
 
-
+### Package manager
 
 ### Packages
 
