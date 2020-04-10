@@ -1,9 +1,9 @@
 On this page, I will discuss my reasoning behind the different programs and plugins I will use to make the registration feature.
 
-* Code editor
-* Plugins (code editor)
-* Templating engine
-* [Package manager] (#package-manager)
+* [Code editor](#code-editor) 
+* [Plugins](#plugins)
+* [Templating engine](#templating-engine)
+* [Package manager](#package-manager)
 * [Packages](#packages)
 
 ### Code editor: Atom
@@ -55,7 +55,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Interdum et malesuada f
 
 
 
+### Code editor
 
+### Plugins
+
+### Templating engine
 
 ### Package manager
 
