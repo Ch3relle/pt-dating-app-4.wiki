@@ -4,6 +4,17 @@
 * [Closures](#closures)
 
 ### Prototypes in JavaScript
+
+`code example`
+
 ### Hoisting
+
+`code example`
+
 ### Higher Order Functions
+
+`code example`
+
 ### Closures
+
+`code example`
