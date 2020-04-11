@@ -60,11 +60,18 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Interdum et malesuada f
 * platformio-ide-terminal
 
 ### Templating engine
+* Pug
+* EJS
+* Handlebars
 
 ### Package manager
 
 ### Packages
 
 ### Database
+A database is a place where you store data. There are different database, such as: MySQL, MongoDB and MongoDB Atlas. I will show you the comparisons between the three as well as my pick for my project.
 
+* MySQL
+* MongoDB
+* MongoDB Atlas
 
