@@ -8,6 +8,11 @@
 code example
 
 ### Hoisting
+* What is it?
+* Variable
+* Function
+* Use
+
 The word 'hoisting'
 
 
@@ -25,4 +30,6 @@ code example
 code example
 
 ### Sources:  
+**Hoisting - Woordenlijst | MDN** - MDN-webdocumenten. Consulted on April 11 2020, from [https://developer.mozilla.org/nl/docs/Glossary/Hoisting](https://developer.mozilla.org/nl/docs/Glossary/Hoisting)
+
 **18: Hoisting in JavaScript Explained | What is Hoisting in JavaScript | JavaScript Tutorial** - YouTube. Consulted on April 11 2020, from [https://www.youtube.com/watch?v=ppMlvGMT2qE](https://www.youtube.com/watch?v=ppMlvGMT2qE)
