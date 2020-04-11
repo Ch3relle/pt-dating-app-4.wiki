@@ -5,16 +5,19 @@
 
 ### Prototypes in JavaScript
 
-`code example`
+code example
 
 ### Hoisting
 
-`code example`
+```javascript
+let aWord;    
+aWord = cat;
+```
 
 ### Higher Order Functions
 
-`code example`
+code example
 
 ### Closures
 
-`code example`
+code example
