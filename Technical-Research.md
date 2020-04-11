@@ -5,6 +5,7 @@ On this page, I will discuss my reasoning behind the different programs and plug
 * [Templating engine](#templating-engine)
 * [Package manager](#package-manager)
 * [Packages](#packages)
+* [Database](#database)
 
 ### Code editor: Atom
 * _Waarom?_: Ik heb van meerdere mensen om mij heen gehoord dat zij gebruik maken van Atom en dat het een goede volgende stap was van Brackets wat ik voorheen gebruikte.
@@ -63,5 +64,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Interdum et malesuada f
 ### Package manager
 
 ### Packages
+
+### Database
 
 
