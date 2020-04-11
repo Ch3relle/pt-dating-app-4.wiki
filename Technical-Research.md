@@ -51,6 +51,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Interdum et malesuada f
 
 
 ### Code editor
+* Atom
+* Visual Studio Code
+* Sublime
 
 ### Plugins
 * atom-beautify
