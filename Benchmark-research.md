@@ -56,13 +56,13 @@ Chatting
 The user actions that are available inside the app are:
 - [x] Register
 - [x] Editing user profile
-* Search
+- [x] Search (through matches you've made)
 - [x] Upgrading account (via a subscription)
 - [x] Sending messages (when you have a match)
 - [x] Reading messages
-* Liking
+- [x] Liking (when you are looking for matches)
 - [x] Posting photos
-* Receiving photos (through messages)
+- [x] Receiving photos (through messages)
 * Chatting
 
 
