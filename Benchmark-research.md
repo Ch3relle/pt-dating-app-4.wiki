@@ -42,15 +42,17 @@ For this project, I have decided to download the app and get a bit of an idea of
 When signing up to Tinder, you'll be able to sign in with a Google-account, Facebook-account or phone number.
 A phone number is required.
 
-After signing up you'll be asked to give your birth date, gender, state your occupation and select photos and or gifs from your phone's gallery. After setting up your profile you can start finding a match.
+After signing up you'll be asked to give your birth date, gender, state your education and select photos and or gifs from your phone's gallery. After setting up your profile, you'll have to turn on your location, and then you can start finding a match.
 
 You can add a message to your profile so people can get to know you or know your intentions for being on Tinder. You're also able to add your 'Anthem' from Spotify. If you want to add more songs you'll have to connect your Spotify-account. Just like you're able to connect your Spotify-account, you can connect people to you Instagram-account.
 
 On Tinder, you're able to get verified by proving you are the owner of the profile. To do this you'll have to upload 2 selfies, and if they match you'll be verified.
 
-Swiping
-Options
-Chatting
+#### Matching
+
+
+#### Chatting
+
 
 #### User actions
 The user actions that are available inside the app are:
