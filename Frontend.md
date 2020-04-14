@@ -25,18 +25,27 @@ During my project, my user has to register to be able to use the app, and one of
 code example
 
 ### Hoisting
-* What is it?
-* Variable
-* Function
-* Use
+The word 'hoisting' means 'to lift' or 'to raise'. In Javascript, hoisting pertains to variables and functions.
+When you declare a variable you generally declare the variable and assign it a value, for example:
 
-The word 'hoisting'
+```javascript  
+aWord = cat;
+let aWord;
+```
 
+But that is not always the case, this is when hoisting come into play. You can 'use' a variable before declaring it, meaning: you can call a variable before declaring it (adding a var, let or const) and giving it a value.
+You are 'lifting' a variable before it has been acknowledged.
 
-```javascript
-let aWord;    
+```javascript  
+let aWord;
 aWord = cat;
 ```
+
+When you run the code with that variable, JavaScript will essentially read the document from top to bottom. All the declarations on the page will be read, brought to the top and accessible to use.
+
+Though hoisting is possible, it's not an ideal thing to do as it may cause errors when running your code, and if in the case of functions might slow down your webpage while loading, because functions take space.
+
+Overall you'll want to avoid hoisting by assigning your variables a value, naming your functions and declaring variables inside functions.
 
 ### Higher Order Functions
 
