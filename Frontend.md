@@ -56,6 +56,8 @@ Overall you'll want to avoid hoisting by assigning your variables a value, namin
 
 
 ### Sources:  
+**Progressive Enhancement: What It Is, And How To Use It? — Smashing Magazine** - Smashing Magazine. Consulted on February 13 2020, from [https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/](https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/)
+
 **Hoisting - Woordenlijst | MDN** - MDN-webdocumenten. Consulted on April 11 2020, from [https://developer.mozilla.org/nl/docs/Glossary/Hoisting](https://developer.mozilla.org/nl/docs/Glossary/Hoisting)
 
 **18: Hoisting in JavaScript Explained | What is Hoisting in JavaScript | JavaScript Tutorial** - YouTube. Consulted on April 11 2020, from [https://www.youtube.com/watch?v=ppMlvGMT2qE](https://www.youtube.com/watch?v=ppMlvGMT2qE)
