@@ -22,7 +22,7 @@ During my project, my user has to register to be able to use the app, and one of
 
 ### Prototypes in JavaScript
 
-code example
+
 
 ### Hoisting
 The word 'hoisting' means 'to lift' or 'to raise'. In Javascript, hoisting pertains to variables and functions.
@@ -49,11 +49,11 @@ Overall you'll want to avoid hoisting by assigning your variables a value, namin
 
 ### Higher Order Functions
 
-code example
+
 
 ### Closures
 
-code example
+
 
 ### Sources:  
 **Hoisting - Woordenlijst | MDN** - MDN-webdocumenten. Consulted on April 11 2020, from [https://developer.mozilla.org/nl/docs/Glossary/Hoisting](https://developer.mozilla.org/nl/docs/Glossary/Hoisting)
