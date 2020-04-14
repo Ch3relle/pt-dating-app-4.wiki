@@ -1,7 +1,10 @@
+* [Progressive Enhancement](#progressive-enhancement)
 * [Prototypes in JavaScript](#prototypes-in-javascript)
 * [Hoisting](#hoisting)
 * [Higher Order Functions](#higher-order-functions)
 * [Closures](#closures)
+
+### Progressive Enhancement
 
 ### Prototypes in JavaScript
 
