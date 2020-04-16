@@ -1,6 +1,7 @@
 ## Benchmark research
 
 ### In general
+---
 Below you'll find general user intentions, search and actions.
 
 #### User intentions
@@ -34,6 +35,7 @@ Below you'll find general user intentions, search and actions.
 * Chatting
 
 ### Small deep dive into: Tinder
+---
 Tinder is a well known dating app, which has been around since September 12th 2012. What made the application so well known among the public was a feature: swiping. The whole idea: as a user of the app, you are supposed to show your interest by swiping away people you have no interest for and people you do have interest for.
 
 For this project, I have decided to download the app and get a bit of an idea of the UI and design of a dating app, in this case, Tinder.
@@ -51,12 +53,22 @@ On Tinder, you're able to get verified by proving you are the owner of the profi
 ![benchmark3](https://user-images.githubusercontent.com/60677803/79388499-bc90f200-7f6d-11ea-9e0e-1eb633142aa1.jpg)
 
 #### Matching
+
+The premise of Tinder is to swipe to find your match. If you swipe left it's a 'NOPE' and swiping to the right is a 'LIKE'. You can also swipe to the top, which is called a 'SUPER LIKE'. You only get one super like.
+
+Getting a match essentially happens when you swipe to the right on someone, and they swipe to the right as well. What follows is a screen, which tells you matched, and encourages you to 'say something nice'. If you don't want to chat yet you also get the option to continue swiping.
+
+If you choose to chat, you'll be brought to a chat screen, and there you'll be able to start a conversation or send each other gifs.
+
+When swiping you're swiping through profiles. A profile shows you the name of the person, their age and picture(s). As a user, you can add a description about yourself or what you're looking for, add songs from Spotify or your Instagram-account.
+
+Tinder offers subscriptions, with which you can unlock different perks. There are 2 types of subscriptions available in Tinder: Tinder Gold and Tinder Plus. Compared to Tinder Gold, Tinder Plus is cheaper but has fewer perks to offer. A few available perks are unlimited swipes, the ability to see who has liked you, unlimited rewinds, etc.
+
+> Note: Something I noticed during swiping was that if you swipe 'NOPE' long enough, Tinder would add buttons. It ended up being 3 buttons and a message to get a subscription.
+
 ![benchmark1](https://user-images.githubusercontent.com/60677803/79382379-b39b2300-7f63-11ea-92de-0b22976d99cb.jpg)
 
-#### Chatting
-
-
-#### User actions
+#### User actions checklist
 The user actions that are available inside the app are:
 - [x] Register
 - [x] Editing user profile
@@ -66,13 +78,6 @@ The user actions that are available inside the app are:
 - [x] Reading messages
 - [x] Liking (when you are looking for matches)
 - [x] Posting photos
-- [x] Receiving photos (through messages)
-* Chatting
-
-
-
-Notes:
-There are two types of subscriptions: tinder gold and tinder plus.
-
-
+- [ ] Receiving photos
+- [x] Chatting (when you have a match)
 
