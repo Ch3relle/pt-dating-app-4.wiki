@@ -10,23 +10,27 @@ On this page, I will discuss my reasoning behind the different programs and plug
 ---
 
 ### Code editor
-* Atom
-* Visual Studio Code
-* Sublime
+
+
+#### Atom
+#### Visual Studio Code
+#### Sublime
 
 ### Plugins
-* atom-beautify
-* atom-html-preview
-* emmet
-* language-ejs
-* platformio-ide-terminal
+Inside of Atom, you're able to download packages. Packages are essentially features/extensions you can use to add to say make your coding experience easier. Here are the following packages I used during coding:
+
+* **atom-beautify**:
+* **atom-html-preview**:
+* **emmet**:
+* **language-ejs**:
+* **platformio-ide-terminal**:
 
 ### Templating engine
 A templating engine is a way to use your static template files in your application.
 
 With a templating engine, you can create layouts, which you then can use to include inside of your static webpage. These layouts are made up of partials, which you include inside of your static files. Partials are easy to adjust since you don't have to scroll through your webpage to make the change, but since it's a 'part' of a document you can just go to your partial and change it.
 
-For my project, I looked for a templating engine to use to create my application. I decided to look at 3 well known templating engines: EJS, Handlebars and Pug. The most important requirement to me, when picking a templating engine, was for it to be easy to understand.
+For my project, I looked for a templating engine to use to create my application. I decided to look at 3 well known templating engines: **EJS, Handlebars and Pug**. The most important requirement to me, when picking a templating engine, was for it to be easy to understand.
 
 #### EJS (Embedded JavaScript)  
 * Features of EJS are (according to their website):
