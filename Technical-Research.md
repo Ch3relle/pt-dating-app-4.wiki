@@ -10,18 +10,21 @@ On this page, I will discuss my reasoning behind the different programs and plug
 ---
 
 ### Code editor
-Before starting my project I had to get a different code editor. I previously used Brackets but had to change code editors due to the project. The following requirements that I had for my new code editor were:
-• ability to add plugins
-• availability of duel screen
-• a plugin like beautify, preferably beautify
-• a plugin like emmet, preferably emmet
-• customizable
+Before starting my project I had to get a different code editor. I previously used Brackets but had to change code editors due to the project. The following requirements that I had for my new code editor were: 
+* ability to add plugins 
+* availability of duel screen 
+* a plugin like beautify, preferably beautify 
+* a plugin like emmet, preferably emmet 
+* customizable 
 
 I decided to look at 3 well known code editors: **Atom, Visual Studio Code and Sublime**.
 
 #### Atom
 #### Visual Studio Code
 #### Sublime
+
+
+
 
 #### My choice
 I ended up picking Atom. I honestly already had Atom in mind, because I've heard it's a good editor. I have classmates, who use it as well as teachers. It was also an option I had last year when I first started using HTML and CSS. I also know it has plugins like beautify and emmet, since like I said, it was an option when I had to pick a code editor for the first time.
@@ -75,37 +78,22 @@ I picked EJS. EJS was recommended during one of my classes, and I remembered thi
 
 * express
 * nodemon
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
+* body-parser
+* express-session
+* bcryptjs
+* mongodb
+* mongoose
+* dotenv
+* path
+* 
+* 
 
 
 ---
 
 ### Database
-A database is a place where you store data. There are different database, such as: MySQL, MongoDB and MongoDB Atlas. I will show you the comparisons between the three as well as my pick for my project.
+A database is a place where you store data.
 
-* MySQL
-* MongoDB
 * MongoDB Atlas
 
 ---
