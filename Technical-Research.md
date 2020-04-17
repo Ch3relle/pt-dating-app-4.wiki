@@ -23,6 +23,9 @@ I decided to look at 3 well known code editors: **Atom, Visual Studio Code and S
 #### Visual Studio Code
 #### Sublime
 
+
+---
+
 ### Plugins
 Inside of Atom, you're able to download plugins. Plugins are essentially features/extensions you can use to add to say make your coding experience easier. Here are the following plugins I used during coding:
 
@@ -30,6 +33,8 @@ Inside of Atom, you're able to download plugins. Plugins are essentially feature
 * [**atom-html-preview**](https://atom.io/packages/atom-html-preview): previews html inside of Atom.
 * [**emmet**](https://atom.io/packages/emmet): improves HTML & CSS workflow.
 * [**platformio-ide-terminal**](https://atom.io/packages/platformio-ide-terminal): opens terminals inside of Atom.
+
+---
 
 ### Templating engine
 A templating engine is a way to use your static template files in your application.
