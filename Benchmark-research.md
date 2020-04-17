@@ -86,6 +86,6 @@ The user actions that are available inside the app are:
 - [x] Chatting (when you have a match)
 
 
-In sights
-Signing up to Tinder is fairly simple, matching as well. I want that simplicity in my app as well. W
-One thing that stood out to me was one screen per action during signing up.
+**In sights**
+**Signing up to Tinder is fairly simple, matching as well. I want that simplicity in my app as well. W**
+**One thing that stood out to me was one screen per action during signing up.**
