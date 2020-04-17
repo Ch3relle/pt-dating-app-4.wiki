@@ -66,15 +66,37 @@ When including partials into a static file you have to use `<%- include('partial
 #### Pug
 
 
-My choice
+#### My choice
 I picked EJS. EJS was recommended during one of my classes, and I remembered thinking 'this seems do-able'. Which it was. I can keep my static file the same and only have to add tags in certain places where I want input or output. Unlike Pug which has quite a steep learning curve. As a beginner with templates, EJS feels more secure. Handlebars didn't look that easy to get into either.
 
 ---
 
 ### Packages
 
-express
-nodemon
+* express
+* nodemon
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
+*
 
 
 ---
