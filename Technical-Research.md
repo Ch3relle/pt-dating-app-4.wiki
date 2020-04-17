@@ -17,6 +17,8 @@ Before starting my project I had to get a different code editor. I previously us
 • a plugin like emmet, preferably emmet
 • customizable
 
+I decided to look at 3 well known code editors: Atom, Visual Studio Code and Sublime.
+
 #### Atom
 #### Visual Studio Code
 #### Sublime
