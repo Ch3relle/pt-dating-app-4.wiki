@@ -10,7 +10,12 @@ On this page, I will discuss my reasoning behind the different programs and plug
 ---
 
 ### Code editor
-
+Before starting my project I had to get a different code editor. I previously used Brackets but had to change code editors due to the project. The following requirements that I had for my new code editor were:
+• ability to add plugins
+• availability of duel screen
+• a plugin like beautify, preferably beautify
+• a plugin like emmet, preferably emmet
+• customizable
 
 #### Atom
 #### Visual Studio Code
