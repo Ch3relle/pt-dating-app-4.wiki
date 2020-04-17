@@ -3,7 +3,6 @@ On this page, I will discuss my reasoning behind the different programs and plug
 * [Code editor](#code-editor) 
 * [Plugins](#plugins)
 * [Templating engine](#templating-engine)
-* [Package manager](#package-manager)
 * [Packages](#packages)
 * [Database](#database)
 
@@ -54,8 +53,6 @@ When including partials into a static file you have to use `<%- include('partial
 
 
 
-
-### Package manager
 
 ### Packages
 
