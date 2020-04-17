@@ -17,7 +17,7 @@ On this page, I will discuss my reasoning behind the different programs and plug
 #### Sublime
 
 ### Plugins
-Inside of Atom, you're able to download packages. Packages are essentially features/extensions you can use to add to say make your coding experience easier. Here are the following packages I used during coding:
+Inside of Atom, you're able to download plugins. Plugins are essentially features/extensions you can use to add to say make your coding experience easier. Here are the following plugins I used during coding:
 
 * **atom-beautify**:
 * **atom-html-preview**:
