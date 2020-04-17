@@ -21,8 +21,8 @@ Inside of Atom, you're able to download plugins. Plugins are essentially feature
 * [**atom-beautify**](https://atom.io/packages/atom-beautify): outlines code to clean up the overall look of your code.
 * [**atom-html-preview**](https://atom.io/packages/atom-html-preview):
 * [**emmet**]():
-* **language-ejs**:
-* **platformio-ide-terminal**:
+* [**language-ejs**]():
+* [**platformio-ide-terminal**]():
 
 ### Templating engine
 A templating engine is a way to use your static template files in your application.
