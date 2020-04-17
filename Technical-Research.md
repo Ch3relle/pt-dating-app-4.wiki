@@ -68,6 +68,8 @@ When including partials into a static file you have to use `<%- include('partial
 
 ### Packages
 
+---
+
 ### Database
 A database is a place where you store data. There are different database, such as: MySQL, MongoDB and MongoDB Atlas. I will show you the comparisons between the three as well as my pick for my project.
 
@@ -75,5 +77,6 @@ A database is a place where you store data. There are different database, such a
 * MongoDB
 * MongoDB Atlas
 
+---
 
 ### Code standards
