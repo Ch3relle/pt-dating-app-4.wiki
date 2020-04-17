@@ -23,6 +23,9 @@ I decided to look at 3 well known code editors: **Atom, Visual Studio Code and S
 #### Visual Studio Code
 #### Sublime
 
+#### My choice
+I ended up picking Atom. I honestly already had Atom in mind, because I've heard it's a good editor. I have classmates, who use it as well as teachers. It was also an option I had last year when I first started using HTML and CSS. I also know it has plugins like beautify and emmet, since like I said, it was an option when I had to pick a code editor for the first time.
+
 
 ---
 
