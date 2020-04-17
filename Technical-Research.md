@@ -19,8 +19,8 @@ On this page, I will discuss my reasoning behind the different programs and plug
 Inside of Atom, you're able to download plugins. Plugins are essentially features/extensions you can use to add to say make your coding experience easier. Here are the following plugins I used during coding:
 
 * [**atom-beautify**](https://atom.io/packages/atom-beautify): outlines code to clean up the overall look of your code.
-* **atom-html-preview**:
-* **emmet**:
+* [**atom-html-preview**](https://atom.io/packages/atom-html-preview):
+* [**emmet**]():
 * **language-ejs**:
 * **platformio-ide-terminal**:
 
