@@ -19,10 +19,9 @@ On this page, I will discuss my reasoning behind the different programs and plug
 Inside of Atom, you're able to download plugins. Plugins are essentially features/extensions you can use to add to say make your coding experience easier. Here are the following plugins I used during coding:
 
 * [**atom-beautify**](https://atom.io/packages/atom-beautify): outlines code to clean up the overall look of your code.
-* [**atom-html-preview**](https://atom.io/packages/atom-html-preview):
-* [**emmet**]():
-* [**language-ejs**]():
-* [**platformio-ide-terminal**]():
+* [**atom-html-preview**](https://atom.io/packages/atom-html-preview): previews html inside of Atom.
+* [**emmet**](https://atom.io/packages/emmet): improves HTML & CSS workflow.
+* [**platformio-ide-terminal**](https://atom.io/packages/platformio-ide-terminal): opens terminals inside of Atom.
 
 ### Templating engine
 A templating engine is a way to use your static template files in your application.
