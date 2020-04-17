@@ -5,6 +5,7 @@ On this page, I will discuss my reasoning behind the different programs and plug
 * [Templating engine](#templating-engine)
 * [Packages](#packages)
 * [Database](#database)
+* [Code standards](#code-standards)
 
 ---
 
@@ -62,3 +63,5 @@ A database is a place where you store data. There are different database, such a
 * MongoDB
 * MongoDB Atlas
 
+
+### Code standards
