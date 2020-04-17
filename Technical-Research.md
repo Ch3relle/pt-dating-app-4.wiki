@@ -7,39 +7,7 @@ On this page, I will discuss my reasoning behind the different programs and plug
 * [Packages](#packages)
 * [Database](#database)
 
-### Code editor
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+---
 
 ### Code editor
 * Atom
