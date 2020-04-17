@@ -56,9 +56,13 @@ On Tinder, you're able to get verified by proving you are the owner of the profi
 
 The premise of Tinder is to swipe to find your match. If you swipe left it's a 'NOPE' and swiping to the right is a 'LIKE'. You can also swipe to the top, which is called a 'SUPER LIKE'. You only get one super like.
 
+![benchmark6](https://user-images.githubusercontent.com/60677803/79541287-da537980-8089-11ea-920e-9cdca9350e5c.jpg)
+
 Getting a match essentially happens when you swipe to the right on someone, and they swipe to the right as well. What follows is a screen, which tells you matched, and encourages you to 'say something nice'. If you don't want to chat yet you also get the option to continue swiping.
 
 If you choose to chat, you'll be brought to a chat screen, and there you'll be able to start a conversation or send each other gifs.
+
+![benchmark5](https://user-images.githubusercontent.com/60677803/79517358-3ef0e300-804e-11ea-9093-c0b0e216700b.jpg)
 
 When swiping you're swiping through profiles. A profile shows you the name of the person, their age and picture(s). As a user, you can add a description about yourself or what you're looking for, add songs from Spotify or your Instagram-account.
 
@@ -81,3 +85,7 @@ The user actions that are available inside the app are:
 - [ ] Receiving photos
 - [x] Chatting (when you have a match)
 
+
+In sights
+Signing up to Tinder is fairly simple, matching as well. I want that simplicity in my app as well. W
+One thing that stood out to me was one screen per action during signing up.
