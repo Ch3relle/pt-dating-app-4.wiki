@@ -78,7 +78,7 @@ p Once upon a time there was a prince...
 When including partials you add `//-` in front of the location of the file you want to include inside of a static file. For example: `//- includes/head.pug`
 
 #### My choice
-I picked EJS. EJS was recommended during one of my classes, and I remembered thinking 'this seems do-able'. Which it was. I can keep my static file the same and only have to add tags in certain places where I want input or output. Unlike Pug which has quite a steep learning curve. As a beginner with templates, EJS feels more secure. Handlebars didn't look that easy to get into either.
+I picked EJS. EJS was recommended during one of my classes, and I remembered thinking 'this seems do-able'. Which it was. I can keep my static file the same and only have to add tags in certain places where I want input or output. Pug to me looks a bit too bare without all of the tags, a bit disorienting. As a beginner with templates, EJS feels more secure. Handlebars is confusing to me, even looking through their documentation.
 
 ---
 
@@ -93,9 +93,6 @@ I picked EJS. EJS was recommended during one of my classes, and I remembered thi
 * mongoose
 * dotenv
 * path
-* 
-* 
-
 
 ---
 
